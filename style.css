@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #ffffff 0%, #9caa9f 100%);
+  min-height: 100vh;
+  color: #1a1a1a;
+  padding: 32px 20px;
+}
+
+header {
+  max-width: 780px;
+  margin: 0 auto 24px;
+}
+
+header h1 {
+  font-size: 25px;
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+header p {
+  font-size: 15px;
+  color: #888;
+  margin-top: 3px;
+}
+
+.cards {
+  max-width: 780px;
+  margin: 0 auto 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.card {
+  background: white;
+  border: 0.5px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.card .lbl {
+  font-size: 11px;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card .val {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.val-r { color: #ff0000; }
+.val-a { color: #ffc340; }
+.val-g { color: #009100; }
+
+.box {
+  max-width: 780px;
+  margin: 0 auto 16px;
+  background: white;
+  border: 0.5px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.box-head {
+  padding: 10px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 0.5px solid #e0e0e0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px 16px;
+  text-align: left;
+  font-size: 13px;
+}
+
+th {
+  font-size: 11px;
+  color: #000000;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+tr:not(:last-child) td {
+  border-bottom: 0.5px solid #f0f0f0;
+}
+
+td.num {
+  color: #555;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.b-r { background: #fcebeb; color: #ff0000; }
+.b-a { background: #faeeda; color: #ffc340; }
+.b-g { background: #eaf3de; color: #009100; }
+
+.alert-list {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.alert-item {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border-left: 3px solid transparent;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.alert-r { background: #fcebeb; border-color: #ff0000; }
+.alert-a { background: #faeeda; border-color: #ffc340; }
+
+.alert-item strong {
+  display: block;
+  font-size: 13px;
+  color: #1a1a1a;
+  margin-bottom: 2px;
+}
+
+.alert-item span {
+  font-size: 12px;
+  color: #888;
+}
