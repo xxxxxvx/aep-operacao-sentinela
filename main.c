@@ -206,7 +206,7 @@ void menuInterativo(Regiao* lista, Regiao** vetor, int n) {
 
     do {
         printf("\n============================================\n");
-        printf("  SENTINELA LONDRINA — Menu Principal\n");
+        printf("  SENTINELA LONDRINA - Menu Principal\n");
         printf("============================================\n");
         printf("  1. Ranking por LIRAa (ultimo boletim)\n");
         printf("  2. Alertas criticos\n");
@@ -266,7 +266,7 @@ int main(void) {
 
     ordenarPorLiraa(vetor, n);
 
-    printf("SENTINELA LONDRINA — Monitoramento de Arboviroses 2026\n");
+    printf("SENTINELA LONDRINA - Monitoramento de Arboviroses 2026\n");
     printf("======================================================\n");
 
     menuInterativo(lista, vetor, n);
