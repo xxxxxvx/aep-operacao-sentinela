@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sentinela Londrina</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>Sentinela Londrina</h1>
+    <p>Monitoramento de arboviroses —  2026</p>
+  </header>
+
+  <div class="cards" id="cards"></div>
+
+  <div class="box">
+    <div class="box-head">Ranking por LIRAa</div>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Região</th>
+          <th>LIRAa</th>
+          <th>Taxa / 100k</th>
+          <th>Situação</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <div class="box">
+    <div class="box-head">Alertas críticos</div>
+    <div class="alert-list" id="alertas"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
